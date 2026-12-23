@@ -32,4 +32,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, resolution lasted exactly one day)`);
+console.log(`(${ENTRY.length} chars, resolution lasted one whole day)`);
